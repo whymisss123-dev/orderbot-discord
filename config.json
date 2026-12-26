@@ -1,0 +1,20 @@
+{
+  "guild_id": 1580159282400202754,
+  "admin_channel_id": 1581742412861284413,
+  "orders_channel_id": 1585904442404769812,
+  "tickets_category_id": 1581194937129504849,
+  "reseller_admin_channel_id": 1585941425953046588,
+  "reseller_orders_channel_id": 1580159282962497581,
+  "reseller_tickets_category_id": 0,
+  "admin_role_ids": [
+    1585945053463842926
+  ],
+  "admin_user_ids": [],
+  "currency": "₽",
+  "delete_ticket_on_done": false,
+  "verified_role_id": 1586166264290742382,
+  "telegram_admin_ids": [
+    7776290520
+  ],
+  "verification_code_ttl_minutes": 30
+}
